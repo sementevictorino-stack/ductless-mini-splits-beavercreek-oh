@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://beavercreek-hvac.netlify.app/sitemap.xml
+
+# Allow all search engines to crawl the site
+Crawl-delay: 1
+
+# Allow access to CSS and JS files
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Block access to sensitive directories (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.php$
+Disallow: /*.cgi$
